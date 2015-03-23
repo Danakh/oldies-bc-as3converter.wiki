@@ -2,7 +2,7 @@ Just a few words about the project created by weeeBox.
 
 This project is amazing, but you will need a fair amount of work to get a code that does not compile :)
 
-But during the process, you will remove all the actionscript specific features (like getDefinitionByName, which cannot work in c++ or C#) and you'll end with all your class with the right name, in the right file, and a big part of your functions will be ok, saving a lot of work.
+But during the process, you will remove all the actionscript specific features (like getDefinitionByName, which cannot work in c++ or C#) and you'll end with all your classes with the right names, in the right files, and a big part of your functions will be ok, saving a lot of work.
 
 ## Launching the project
 Get the source from GitHub and compile FlexAscParser in Eclipse. I don't remember how I've done, some trial and error until it works, so I can't help you with that part
